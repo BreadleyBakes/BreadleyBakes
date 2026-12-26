@@ -1,4 +1,4 @@
-### Hi, I'm Bradley
+### Hi, I'm Breadley
 
 I make games with Unreal Engine and Godot, together with GPT, Claude and Gemini.
 
